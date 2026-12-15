@@ -1,0 +1,196 @@
+{
+  "checked": "2026-12",
+  "source": "https://amberword.com/",
+  "license": "CC BY 4.0",
+  "languages": {
+    "en": {
+      "encryption_notice": [
+        "Messages and calls are end-to-end encrypted"
+      ],
+      "deleted": [
+        "This message was deleted",
+        "You deleted this message"
+      ],
+      "media_omitted": [
+        "<Media omitted>",
+        "image omitted",
+        "video omitted",
+        "audio omitted",
+        "sticker omitted",
+        "document omitted",
+        "GIF omitted"
+      ],
+      "edited": [
+        "This message was edited"
+      ],
+      "system_notice_fragments": [
+        "security code with",
+        "disappearing messages"
+      ],
+      "attachment_label_ios": "attached",
+      "attachment_note_android": "file attached"
+    },
+    "it": {
+      "encryption_notice": [
+        "I messaggi e le chiamate sono crittografati end-to-end"
+      ],
+      "deleted": [
+        "Questo messaggio è stato eliminato",
+        "Hai eliminato questo messaggio"
+      ],
+      "media_omitted": [
+        "<Media omessi>",
+        "immagine omessa",
+        "video omesso",
+        "audio omesso",
+        "sticker omesso",
+        "documento omesso",
+        "GIF omessa",
+        "messaggio vocale omesso",
+        "Messaggio album"
+      ],
+      "edited": [
+        "Questo messaggio è stato modificato"
+      ],
+      "system_notice_fragments": [
+        "codice di sicurezza",
+        "messaggi effimeri"
+      ],
+      "attachment_label_ios": "allegato",
+      "attachment_note_android": "file allegato"
+    },
+    "es": {
+      "encryption_notice": [
+        "Los mensajes y las llamadas están cifrados de extremo a extremo"
+      ],
+      "deleted": [
+        "Se eliminó este mensaje",
+        "Eliminaste este mensaje"
+      ],
+      "media_omitted": [
+        "<Multimedia omitido>",
+        "imagen omitida",
+        "video omitido",
+        "audio omitido",
+        "sticker omitido",
+        "documento omitido",
+        "GIF omitido"
+      ],
+      "edited": [
+        "Se editó este mensaje"
+      ],
+      "system_notice_fragments": [
+        "código de seguridad",
+        "mensajes temporales"
+      ],
+      "attachment_label_ios": "adjunto",
+      "attachment_note_android": "archivo adjunto"
+    },
+    "de": {
+      "encryption_notice": [
+        "Nachrichten und Anrufe sind Ende-zu-Ende-verschlüsselt"
+      ],
+      "deleted": [
+        "Diese Nachricht wurde gelöscht",
+        "Du hast diese Nachricht gelöscht"
+      ],
+      "media_omitted": [
+        "<Medien ausgeschlossen>",
+        "Bild weggelassen",
+        "Video weggelassen",
+        "Audio weggelassen",
+        "Sticker weggelassen",
+        "Dokument weggelassen",
+        "GIF weggelassen"
+      ],
+      "edited": [
+        "Diese Nachricht wurde bearbeitet"
+      ],
+      "system_notice_fragments": [
+        "Sicherheitsnummer",
+        "selbstlöschende Nachrichten"
+      ],
+      "attachment_label_ios": "Anhang",
+      "attachment_note_android": "Datei angehängt"
+    },
+    "fr": {
+      "encryption_notice": [
+        "Les messages et les appels sont chiffrés de bout en bout"
+      ],
+      "deleted": [
+        "Ce message a été supprimé",
+        "Vous avez supprimé ce message"
+      ],
+      "media_omitted": [
+        "<Médias omis>",
+        "image absente",
+        "vidéo absente",
+        "audio omis",
+        "autocollant omis",
+        "document omis",
+        "GIF retiré"
+      ],
+      "edited": [
+        "Ce message a été modifié"
+      ],
+      "system_notice_fragments": [
+        "code de sécurité",
+        "messages éphémères"
+      ],
+      "attachment_label_ios": "pièce jointe",
+      "attachment_note_android": "fichier joint"
+    },
+    "pt": {
+      "encryption_notice": [
+        "As mensagens e ligações são protegidas com a criptografia de ponta a ponta",
+        "As mensagens e as chamadas são protegidas com a criptografia de ponta a ponta"
+      ],
+      "deleted": [
+        "Esta mensagem foi apagada",
+        "Mensagem apagada",
+        "Você apagou esta mensagem"
+      ],
+      "media_omitted": [
+        "<Arquivo de mídia oculto>",
+        "<Mídia oculta>",
+        "imagem ocultada",
+        "vídeo omitido",
+        "áudio ocultado",
+        "figurinha omitida",
+        "documento omitido",
+        "GIF omitido"
+      ],
+      "edited": [
+        "Esta mensagem foi editada",
+        "Mensagem editada"
+      ],
+      "system_notice_fragments": [
+        "código de segurança",
+        "mensagens temporárias"
+      ],
+      "attachment_label_ios": "anexado",
+      "attachment_note_android": "arquivo anexado"
+    }
+  },
+  "header_examples": {
+    "ios": [
+      "[3/14/26, 9:41:05 AM] Name: text",
+      "[14/03/26, 09:41:05] Name: text",
+      "[14.03.26, 09:41:05] Name: text",
+      "[14/03/2026, 09:41:05] Name: text"
+    ],
+    "android": [
+      "3/14/26, 9:41 AM - Name: text",
+      "14/03/26, 09:41 - Name: text",
+      "14.03.26, 09:41 - Name: text",
+      "14/3/26, 9:41 a. m. - Name: text",
+      "14/03/2026 09:41 - Name: text",
+      "14/03/2026 à 09:41 - Name: text"
+    ]
+  },
+  "notes": [
+    "iPhone adds U+200E (left-to-right mark) before system lines and attachment tags.",
+    "Date order (day/month or month/day) follows the region setting and is not stated in the file.",
+    "iPhone text file is _chat.txt inside the zip; Android uses a translated 'WhatsApp Chat with <name>.txt'."
+  ]
+}
